@@ -1,2 +1,2 @@
 ---
-Copyright &copy; Mark Hesketh
+Copyright 2017 &copy; Mark Hesketh
